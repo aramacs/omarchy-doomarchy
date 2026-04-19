@@ -1,0 +1,23 @@
+# Background and foreground colors
+background = #1a1a2e
+foreground = #e2e8f0
+
+# Standard colors
+palette = 0=#1a1a2e
+palette = 1=#a78bfa
+palette = 2=#818cf8
+palette = 3=#c4b5fd
+palette = 4=#6366f1
+palette = 5=#c084fc
+palette = 6=#22d3ee
+palette = 7=#e2e8f0
+
+# Bright colors
+palette = 8=#312e81
+palette = 9=#c4b5fd
+palette = 10=#a5b4fc
+palette = 11=#ddd6fe
+palette = 12=#818cf8
+palette = 13=#e9d5ff
+palette = 14=#67e8f9
+palette = 15=#f1f5f9

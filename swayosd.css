@@ -1,0 +1,15 @@
+@define-color background #1a1a2e;
+@define-color foreground #e2e8f0;
+
+window {
+    background-color: #1a1a2e;
+    color: #e2e8f0;
+}
+
+#entry {
+    color: #e2e8f0;
+}
+
+#entry:selected {
+    background-color: #312e81;
+}
